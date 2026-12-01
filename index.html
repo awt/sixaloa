@@ -3,93 +3,310 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sixaloa Industries, LLC</title>
-  <meta name="description" content="Sixaloa Industries is a women's beauty products company. For business inquiries, please contact us.">
+  <title>Sixaloa Industries, LLC — RateMySpanish and Sixaloa Cosmetics</title>
+  <meta name="description" content="Sixaloa Industries, LLC is the company behind RateMySpanish, a daily language-learning app, and Sixaloa Cosmetics, a handmade press-on nail brand.">
+  <link rel="canonical" href="https://sixaloa.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://sixaloa.com/">
+  <meta property="og:title" content="Sixaloa Industries, LLC">
+  <meta property="og:description" content="The company behind RateMySpanish and Sixaloa Cosmetics.">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Sixaloa Industries, LLC",
+    "legalName": "Sixaloa Industries, LLC",
+    "url": "https://sixaloa.com/",
+    "foundingDate": "2025",
+    "email": "inquiries@sixaloa.com",
+    "brand": [
+      { "@type": "Brand", "name": "RateMySpanish", "url": "https://ratemyspanish.com/" },
+      { "@type": "Brand", "name": "Sixaloa Cosmetics", "url": "https://sixaloacosmetics.com/" }
+    ]
+  }
+  </script>
   <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
+    :root {
+      --paper: #f6f3ee;
+      --card: #fffdf9;
+      --ink: #2d2d2d;
+      --soft: #6a655e;
+      --rule: #d9d3c8;
+      --accent: #8a4b2f;
+      --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+      --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
     }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
 
     body {
-      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
-      background: #fafafa;
-      color: #333;
-      min-height: 100vh;
+      font-family: var(--sans);
+      background: var(--paper);
+      color: var(--ink);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 0 28px; }
+
+    /* Masthead */
+    .masthead {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 24px;
+      padding: 28px 0 22px;
+      border-bottom: 1px solid var(--ink);
+    }
+
+    .wordmark {
+      font-family: var(--serif);
+      font-size: 1.15rem;
+      letter-spacing: 0.02em;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .masthead nav { display: flex; gap: 26px; }
+
+    .masthead nav a {
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      text-decoration: none;
+      color: var(--soft);
+    }
+
+    .masthead nav a:hover { color: var(--ink); }
+
+    /* Lead */
+    .lead { padding: 88px 0 80px; }
+
+    .kicker {
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 22px;
+    }
+
+    .lead h1 {
+      font-family: var(--serif);
+      font-weight: 400;
+      font-size: clamp(2.3rem, 6vw, 4.2rem);
+      line-height: 1.08;
+      letter-spacing: -0.015em;
+      max-width: 15ch;
+    }
+
+    .lead p:not(.kicker) {
+      margin-top: 28px;
+      max-width: 56ch;
+      font-size: 1.12rem;
+      color: var(--soft);
+    }
+
+    /* Sections */
+    section { padding: 64px 0; border-top: 1px solid var(--rule); }
+
+    .section-head {
+      display: grid;
+      grid-template-columns: 200px 1fr;
+      gap: 32px;
+    }
+
+    .section-head h2 {
+      font-family: var(--sans);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      padding-top: 6px;
+    }
+
+    .prose p { max-width: 62ch; font-size: 1.05rem; }
+    .prose p + p { margin-top: 16px; }
+
+    /* Businesses */
+    .businesses {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      margin-top: 40px;
+    }
+
+    .business {
+      background: var(--card);
+      border: 1px solid var(--rule);
+      padding: 36px 34px 32px;
       display: flex;
       flex-direction: column;
-      justify-content: center;
+    }
+
+    .business .mark {
+      height: 64px;
+      display: flex;
       align-items: center;
-      padding: 40px 20px;
+      margin-bottom: 26px;
     }
 
-    .container {
-      max-width: 600px;
-      text-align: center;
-    }
+    .business .mark img { display: block; max-height: 64px; width: auto; max-width: 100%; }
+    .business .mark img.app-icon { border-radius: 14px; }
 
-    h1 {
-      font-size: 2rem;
-      font-weight: 600;
-      color: #222;
-      margin-bottom: 12px;
-    }
-
-    .tagline {
-      font-size: 1.1rem;
-      color: #666;
-      margin-bottom: 40px;
-    }
-
-    .contact-section {
-      background: #fff;
-      border: 1px solid #e0e0e0;
-      border-radius: 8px;
-      padding: 32px 40px;
-      margin-bottom: 40px;
-    }
-
-    .contact-section h2 {
-      font-size: 1rem;
-      font-weight: 500;
-      color: #444;
-      margin-bottom: 20px;
+    .business .sector {
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
       text-transform: uppercase;
-      letter-spacing: 1px;
+      color: var(--accent);
+      margin-bottom: 8px;
     }
 
-    .contact-section a {
-      color: #2563eb;
+    .business h3 {
+      font-family: var(--serif);
+      font-weight: 400;
+      font-size: 1.75rem;
+      line-height: 1.2;
+      margin-bottom: 14px;
+    }
+
+    .business p { color: var(--soft); }
+    .business p + p { margin-top: 12px; }
+
+    .business .visit {
+      margin-top: auto;
+      padding-top: 26px;
+      font-size: 0.95rem;
+      color: var(--ink);
+    }
+
+    .business .visit a {
       text-decoration: none;
-      font-size: 1.1rem;
+      border-bottom: 1px solid var(--ink);
+      padding-bottom: 2px;
     }
 
-    .contact-section a:hover {
-      text-decoration: underline;
-    }
+    .business .visit a:hover { color: var(--accent); border-color: var(--accent); }
+
+    /* Facts */
+    dl.facts { display: grid; grid-template-columns: 180px 1fr; row-gap: 12px; max-width: 62ch; }
+    dl.facts dt { color: var(--soft); }
+    dl.facts a { text-underline-offset: 3px; }
+    dl.facts a:hover { color: var(--accent); }
 
     footer {
-      color: #999;
+      border-top: 1px solid var(--ink);
+      padding: 26px 0 48px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px 24px;
       font-size: 0.85rem;
+      color: var(--soft);
+    }
+
+    @media (max-width: 760px) {
+      .wrap { padding: 0 20px; }
+      .masthead { flex-direction: column; gap: 14px; }
+      .masthead nav { gap: 20px; }
+      .lead { padding: 56px 0 52px; }
+      section { padding: 44px 0; }
+      .section-head { grid-template-columns: 1fr; gap: 16px; }
+      .businesses { grid-template-columns: 1fr; margin-top: 28px; }
+      .business { padding: 28px 24px; }
+      dl.facts { grid-template-columns: 1fr; row-gap: 2px; }
+      dl.facts dd { margin-bottom: 12px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
     }
   </style>
 </head>
 <body>
-  <div class="container">
-    <h1>Sixaloa Industries, LLC</h1>
-    <p class="tagline">Women's Beauty Products</p>
+  <div class="wrap">
+    <header class="masthead">
+      <a class="wordmark" href="/">Sixaloa Industries, LLC</a>
+      <nav aria-label="Sections">
+        <a href="#about">About</a>
+        <a href="#businesses">Businesses</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
 
-    <div class="contact-section">
-      <h2>Business Inquiries</h2>
-      <a href="mailto:inquiries@sixaloa.com">inquiries@sixaloa.com</a>
-    </div>
+    <main>
+      <div class="lead">
+        <p class="kicker">Software and beauty</p>
+        <h1>We build and run small consumer brands.</h1>
+        <p>Sixaloa Industries, LLC owns and operates RateMySpanish, a daily language-learning app, and Sixaloa Cosmetics, a line of handmade press-on nails.</p>
+      </div>
+
+      <section id="about">
+        <div class="section-head">
+          <h2>About</h2>
+          <div class="prose">
+            <p>Sixaloa Industries, LLC is a privately held Wyoming limited liability company, formed in 2025. We design, build and operate our own products and sell them directly to the people who use them.</p>
+            <p>The company has two main businesses: language-learning software, published under the RateMySpanish name on the web, with an iPhone app on the way, and beauty products, sold under the Sixaloa Cosmetics brand.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="businesses">
+        <div class="section-head">
+          <h2>Businesses</h2>
+          <div class="prose">
+            <p>Each business has its own site, support and customers. Sixaloa Industries, LLC is the legal entity behind both.</p>
+          </div>
+        </div>
+
+        <div class="businesses">
+          <article class="business">
+            <div class="mark"><img class="app-icon" src="/assets/ratemyspanish.png" width="64" height="64" alt="RateMySpanish app icon"></div>
+            <p class="sector">Language-learning software</p>
+            <h3>RateMySpanish</h3>
+            <p>One sentence a day. Learners translate it into Spanish, and an AI tutor grades the answer from 1 to 10 and explains every correction.</p>
+            <p>Subscribers also get grammar courses, extra rounds and a weekly review of their own mistakes. The same product teaches English at RateMyEnglish and French at RateMyFrench.</p>
+            <p class="visit"><a href="https://ratemyspanish.com/">ratemyspanish.com</a></p>
+          </article>
+
+          <article class="business">
+            <div class="mark"><img src="/assets/sixaloa-cosmetics.png" width="370" height="44" alt="Sixaloa Cosmetics"></div>
+            <p class="sector">Beauty products</p>
+            <h3>Sixaloa Cosmetics</h3>
+            <p>Handmade gel press-on nails: reusable sets in salon-style designs, sized from extra small up, that go on in minutes at home.</p>
+            <p>Sixaloa Cosmetics is a brand of Sixaloa Industries, LLC, sold through its own online store.</p>
+            <p class="visit"><a href="https://sixaloacosmetics.com/">sixaloacosmetics.com</a></p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="section-head">
+          <h2>Contact</h2>
+          <dl class="facts">
+            <dt>Legal name</dt>
+            <dd>Sixaloa Industries, LLC</dd>
+            <dt>Business inquiries</dt>
+            <dd><a href="mailto:inquiries@sixaloa.com">inquiries@sixaloa.com</a></dd>
+            <dt>RateMySpanish</dt>
+            <dd><a href="https://ratemyspanish.com/">ratemyspanish.com</a></dd>
+            <dt>Sixaloa Cosmetics</dt>
+            <dd><a href="https://sixaloacosmetics.com/">sixaloacosmetics.com</a></dd>
+          </dl>
+        </div>
+      </section>
+    </main>
 
     <footer>
-      <p>&copy; 2025 Sixaloa Industries, LLC</p>
+      <p>&copy; 2026 Sixaloa Industries, LLC. All rights reserved.</p>
+      <p>RateMySpanish and Sixaloa Cosmetics are brands of Sixaloa Industries, LLC.</p>
     </footer>
   </div>
 </body>
