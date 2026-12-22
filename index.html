@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sixaloa Industries, LLC — RateMySpanish and Sixaloa Cosmetics</title>
-  <meta name="description" content="Sixaloa Industries, LLC is the company behind RateMySpanish, a daily language-learning app, and Sixaloa Cosmetics, a handmade press-on nail brand.">
+  <title>Sixaloa Industries, LLC — RateMySpanish, RateMyLingo and Sixaloa Cosmetics</title>
+  <meta name="description" content="Sixaloa Industries, LLC is the company behind the language-learning products RateMySpanish and RateMyLingo and the press-on nail brand Sixaloa Cosmetics.">
   <link rel="canonical" href="https://sixaloa.com/">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://sixaloa.com/">
   <meta property="og:title" content="Sixaloa Industries, LLC">
-  <meta property="og:description" content="The company behind RateMySpanish and Sixaloa Cosmetics.">
+  <meta property="og:description" content="The company behind RateMySpanish, RateMyLingo and Sixaloa Cosmetics.">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -24,6 +24,7 @@
     "email": "inquiries@sixaloa.com",
     "brand": [
       { "@type": "Brand", "name": "RateMySpanish", "url": "https://ratemyspanish.com/" },
+      { "@type": "Brand", "name": "RateMyLingo", "url": "https://ratemylingo.com/" },
       { "@type": "Brand", "name": "Sixaloa Cosmetics", "url": "https://sixaloacosmetics.com/" }
     ]
   }
@@ -55,7 +56,7 @@
     a { color: inherit; }
     a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 
-    .wrap { max-width: 1040px; margin: 0 auto; padding: 0 28px; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 0 28px; }
 
     /* Masthead */
     .masthead {
@@ -138,7 +139,7 @@
     /* Businesses */
     .businesses {
       display: grid;
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: repeat(3, 1fr);
       gap: 24px;
       margin-top: 40px;
     }
@@ -146,7 +147,7 @@
     .business {
       background: var(--card);
       border: 1px solid var(--rule);
-      padding: 36px 34px 32px;
+      padding: 34px 28px 30px;
       display: flex;
       flex-direction: column;
     }
@@ -185,6 +186,9 @@
       padding-top: 26px;
       font-size: 0.95rem;
       color: var(--ink);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 22px;
     }
 
     .business .visit a {
@@ -192,8 +196,6 @@
       border-bottom: 1px solid var(--ink);
       padding-bottom: 2px;
     }
-
-    .business .visit a + a { margin-left: 22px; }
 
     .business .visit a:hover { color: var(--accent); border-color: var(--accent); }
 
@@ -214,6 +216,13 @@
       color: var(--soft);
     }
 
+    /* Three cards need room: below that, the two software brands share a row
+       and Sixaloa Cosmetics takes the next one. */
+    @media (max-width: 960px) {
+      .businesses { grid-template-columns: 1fr 1fr; }
+      .business:last-child { grid-column: 1 / -1; }
+    }
+
     @media (max-width: 760px) {
       .wrap { padding: 0 20px; }
       .masthead { flex-direction: column; gap: 14px; }
@@ -222,6 +231,7 @@
       section { padding: 44px 0; }
       .section-head { grid-template-columns: 1fr; gap: 16px; }
       .businesses { grid-template-columns: 1fr; margin-top: 28px; }
+      .business:last-child { grid-column: auto; }
       .business { padding: 28px 24px; }
       dl.facts { grid-template-columns: 1fr; row-gap: 2px; }
       dl.facts dd { margin-bottom: 12px; }
@@ -247,7 +257,7 @@
       <div class="lead">
         <p class="kicker">Software and beauty</p>
         <h1>We build and run small consumer brands.</h1>
-        <p>Sixaloa Industries, LLC owns and operates RateMySpanish, a daily language-learning app, and Sixaloa Cosmetics, a line of handmade press-on nails.</p>
+        <p>Sixaloa Industries, LLC owns and operates two language-learning products, RateMySpanish and RateMyLingo, and Sixaloa Cosmetics, a line of handmade press-on nails.</p>
       </div>
 
       <section id="about">
@@ -255,7 +265,7 @@
           <h2>About</h2>
           <div class="prose">
             <p>Sixaloa Industries, LLC is a privately held Wyoming limited liability company, formed in 2025. We design, build and operate our own products and sell them directly to the people who use them.</p>
-            <p>The company has two main businesses: language-learning software, published under the RateMySpanish name on the web, with an iPhone app on the way, and beauty products, sold under the Sixaloa Cosmetics brand.</p>
+            <p>The company has two main businesses: language-learning software and beauty products. The software is published under two names: RateMySpanish, on the web with an iPhone app on the way, and RateMyLingo, for language teachers on YouTube and their viewers. The beauty products are sold under the Sixaloa Cosmetics brand.</p>
           </div>
         </div>
       </section>
@@ -264,7 +274,7 @@
         <div class="section-head">
           <h2>Businesses</h2>
           <div class="prose">
-            <p>Each business has its own site, support and customers. Sixaloa Industries, LLC is the legal entity behind both.</p>
+            <p>Each brand has its own site, support and customers. Sixaloa Industries, LLC is the legal entity behind all three.</p>
           </div>
         </div>
 
@@ -276,6 +286,15 @@
             <p>One sentence a day. Learners translate it into Spanish, and an AI tutor grades the answer from 1 to 10 and explains every correction.</p>
             <p>Subscribers also get grammar courses, extra rounds and a weekly review of their own mistakes. The same product teaches English at RateMyEnglish and French at RateMyFrench.</p>
             <p class="visit"><a href="https://ratemyspanish.com/">ratemyspanish.com</a></p>
+          </article>
+
+          <article class="business">
+            <div class="mark"><img class="app-icon" src="/assets/ratemylingo.svg" width="64" height="64" alt="RateMyLingo icon"></div>
+            <p class="sector">Language-learning software</p>
+            <h3>RateMyLingo</h3>
+            <p>A daily quiz for the viewers of language teachers on YouTube. Each quiz is written from the teacher's newest video: four questions on the lesson and two sentences to translate, graded from 1 to 10 with notes on every mistake.</p>
+            <p>Teachers open a school for free and share its link with their channel. Viewers subscribe through that link, and the teacher earns from every subscription.</p>
+            <p class="visit"><a href="https://ratemylingo.com/">ratemylingo.com</a></p>
           </article>
 
           <article class="business">
@@ -299,6 +318,8 @@
             <dd><a href="mailto:inquiries@sixaloa.com">inquiries@sixaloa.com</a></dd>
             <dt>RateMySpanish</dt>
             <dd><a href="https://ratemyspanish.com/">ratemyspanish.com</a></dd>
+            <dt>RateMyLingo</dt>
+            <dd><a href="https://ratemylingo.com/">ratemylingo.com</a></dd>
             <dt>Sixaloa Cosmetics</dt>
             <dd><a href="https://sixaloacosmetics.com/">sixaloacosmetics.com</a> · <a href="https://www.amazon.com/s?me=A3PPR042OC9LL7">Amazon store</a></dd>
           </dl>
@@ -308,7 +329,7 @@
 
     <footer>
       <p>&copy; 2026 Sixaloa Industries, LLC. All rights reserved.</p>
-      <p>RateMySpanish and Sixaloa Cosmetics are brands of Sixaloa Industries, LLC.</p>
+      <p>RateMySpanish, RateMyLingo and Sixaloa Cosmetics are brands of Sixaloa Industries, LLC.</p>
     </footer>
   </div>
 </body>
